@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import { Github } from "lucide-react";
-import profileImg from "@/assets/profile.jpg";
 
 const HeroSection = () => {
   return (
@@ -83,18 +82,7 @@ const HeroSection = () => {
         >
           <div className="relative w-64 h-64 md:w-80 md:h-80">
             {/* Spinning ring */}
-            <div className="profile-ring" />
-            <div className="absolute inset-[3px] rounded-full overflow-hidden bg-background">
-              <img
-                src={profileImg}
-                alt="Girija Halagali"
-                className="w-full h-full object-cover"
-              />
-            </div>
-            {/* Glow effect */}
-            <div className="absolute -inset-4 rounded-full bg-neon/10 blur-2xl -z-10" />
-          </div>
-
+           
           {/* Floating orb */}
           <motion.div
             className="absolute -right-8 -bottom-4 w-20 h-20 rounded-full"
