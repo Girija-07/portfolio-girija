@@ -4,10 +4,10 @@ import { Github } from "lucide-react";
 const HeroSection = () => {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center px-6 overflow-hidden">
-      <div className="container mx-auto max-w-6xl flex flex-col lg:flex-row items-center gap-12 lg:gap-20 py-20">
+      <div className="container mx-auto max-w-6xl py-20">
         {/* Text */}
         <motion.div
-          className="flex-1 text-center lg:text-left z-10"
+          className="text-center z-10"
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8 }}
@@ -41,7 +41,7 @@ const HeroSection = () => {
           </motion.p>
 
           <motion.p
-            className="text-muted-foreground text-lg max-w-xl mb-10 leading-relaxed"
+            className="text-muted-foreground text-lg max-w-xl mb-10 leading-relaxed mx-auto"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5 }}
@@ -51,7 +51,7 @@ const HeroSection = () => {
           </motion.p>
 
           <motion.div
-            className="flex flex-wrap gap-4 justify-center lg:justify-start"
+            className="flex flex-wrap gap-4 justify-center"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.6 }}
@@ -72,31 +72,8 @@ const HeroSection = () => {
             </a>
           </motion.div>
         </motion.div>
-
-        {/* Profile Image */}
-        <motion.div
-          className="relative z-10"
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.3 }}
-        >
-          <div className="relative w-64 h-64 md:w-80 md:h-80">
-            {/* Spinning ring */}
-           
-          {/* Floating orb */}
-          <motion.div
-            className="absolute -right-8 -bottom-4 w-20 h-20 rounded-full"
-            style={{
-              background: "radial-gradient(circle, hsl(210 100% 60% / 0.6), hsl(40 40% 85% / 0.2))",
-              filter: "blur(1px)",
-            }}
-            animate={{ y: [-10, 10, -10], x: [-5, 5, -5] }}
-            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-          />
-        </motion.div>
       </div>
     </section>
-  );
-};
+  )
+}
 
-export default HeroSection;
